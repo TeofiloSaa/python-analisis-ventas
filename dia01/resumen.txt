@@ -1,0 +1,6 @@
+=== RESUMEN DE VENTAS ===
+electronica: $3180
+ropa: $545
+alimentos: $146
+Total general: $3871
+==========================
